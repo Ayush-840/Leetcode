@@ -110,6 +110,7 @@
 | [0491-non-decreasing-subsequences](https://github.com/Ayush-840/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/Ayush-840/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Ayush-840/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0997-find-the-town-judge](https://github.com/Ayush-840/Leetcode/tree/master/0997-find-the-town-judge) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -187,6 +188,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ayush-840/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Ayush-840/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0491-non-decreasing-subsequences](https://github.com/Ayush-840/Leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [0997-find-the-town-judge](https://github.com/Ayush-840/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1079-letter-tile-possibilities](https://github.com/Ayush-840/Leetcode/tree/master/1079-letter-tile-possibilities) |
 ## Backtracking
 |  |
@@ -258,4 +260,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Ayush-840/Leetcode/tree/master/0056-merge-intervals) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/Ayush-840/Leetcode/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
