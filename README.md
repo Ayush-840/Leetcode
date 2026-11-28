@@ -264,4 +264,5 @@
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/Ayush-840/Leetcode/tree/master/0997-find-the-town-judge) |
+| [1791-find-center-of-star-graph](https://github.com/Ayush-840/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
