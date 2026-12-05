@@ -16,8 +16,8 @@ class Solution(object):
         n=len(nums)
         if n==1:
             return nums[0]
-        first = helper(nums[:-1])
-        scnd= helper(nums[1:])
+        first = helper(nums[0:n-1])
+        scnd= helper(nums[1:n])
         return max(first,scnd)
 
         
