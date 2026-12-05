@@ -112,6 +112,7 @@
 | [0491-non-decreasing-subsequences](https://github.com/Ayush-840/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/Ayush-840/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Ayush-840/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0994-rotting-oranges](https://github.com/Ayush-840/Leetcode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Ayush-840/Leetcode/tree/master/0997-find-the-town-judge) |
 ## Divide and Conquer
 |  |
@@ -134,6 +135,7 @@
 | [0112-path-sum](https://github.com/Ayush-840/Leetcode/tree/master/0112-path-sum) |
 | [0547-number-of-provinces](https://github.com/Ayush-840/Leetcode/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Ayush-840/Leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0994-rotting-oranges](https://github.com/Ayush-840/Leetcode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ayush-840/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Sorting
 |  |
@@ -276,4 +278,8 @@
 | ------- |
 | [0547-number-of-provinces](https://github.com/Ayush-840/Leetcode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ayush-840/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/Ayush-840/Leetcode/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
