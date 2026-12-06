@@ -105,6 +105,7 @@
 | [0046-permutations](https://github.com/Ayush-840/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Ayush-840/Leetcode/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Ayush-840/Leetcode/tree/master/0056-merge-intervals) |
+| [0063-unique-paths-ii](https://github.com/Ayush-840/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/Ayush-840/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Ayush-840/Leetcode/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ayush-840/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -182,6 +183,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Ayush-840/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Ayush-840/Leetcode/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/Ayush-840/Leetcode/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Ayush-840/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Ayush-840/Leetcode/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Ayush-840/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Ayush-840/Leetcode/tree/master/0132-palindrome-partitioning-ii) |
@@ -287,6 +289,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Ayush-840/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0994-rotting-oranges](https://github.com/Ayush-840/Leetcode/tree/master/0994-rotting-oranges) |
 ## Combinatorics
 |  |
