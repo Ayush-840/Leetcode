@@ -117,6 +117,7 @@
 | [0491-non-decreasing-subsequences](https://github.com/Ayush-840/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/Ayush-840/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Ayush-840/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0931-minimum-falling-path-sum](https://github.com/Ayush-840/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Ayush-840/Leetcode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Ayush-840/Leetcode/tree/master/0997-find-the-town-judge) |
 ## Divide and Conquer
@@ -193,6 +194,7 @@
 | [0213-house-robber-ii](https://github.com/Ayush-840/Leetcode/tree/master/0213-house-robber-ii) |
 | [0526-beautiful-arrangement](https://github.com/Ayush-840/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Ayush-840/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0931-minimum-falling-path-sum](https://github.com/Ayush-840/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 ## Memoization
 |  |
 | ------- |
@@ -293,6 +295,7 @@
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Ayush-840/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ayush-840/Leetcode/tree/master/0064-minimum-path-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/Ayush-840/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Ayush-840/Leetcode/tree/master/0994-rotting-oranges) |
 ## Combinatorics
 |  |
