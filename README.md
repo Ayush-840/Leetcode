@@ -114,6 +114,7 @@
 | [0213-house-robber-ii](https://github.com/Ayush-840/Leetcode/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ayush-840/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/Ayush-840/Leetcode/tree/master/0216-combination-sum-iii) |
+| [0416-partition-equal-subset-sum](https://github.com/Ayush-840/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0491-non-decreasing-subsequences](https://github.com/Ayush-840/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/Ayush-840/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Ayush-840/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -192,6 +193,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/Ayush-840/Leetcode/tree/master/0132-palindrome-partitioning-ii) |
 | [0198-house-robber](https://github.com/Ayush-840/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Ayush-840/Leetcode/tree/master/0213-house-robber-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/Ayush-840/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0526-beautiful-arrangement](https://github.com/Ayush-840/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Ayush-840/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0931-minimum-falling-path-sum](https://github.com/Ayush-840/Leetcode/tree/master/0931-minimum-falling-path-sum) |
@@ -301,4 +303,12 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Ayush-840/Leetcode/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Ayush-840/Leetcode/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Ayush-840/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
