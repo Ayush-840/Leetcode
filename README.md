@@ -14,6 +14,7 @@
 | [0002-add-two-numbers](https://github.com/Ayush-840/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Ayush-840/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Ayush-840/Leetcode/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/Ayush-840/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Ayush-840/Leetcode/tree/master/0070-climbing-stairs) |
 ## Recursion
 |  |
@@ -180,6 +181,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Ayush-840/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Ayush-840/Leetcode/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/Ayush-840/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Ayush-840/Leetcode/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Ayush-840/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Ayush-840/Leetcode/tree/master/0132-palindrome-partitioning-ii) |
@@ -286,4 +288,8 @@
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/Ayush-840/Leetcode/tree/master/0994-rotting-oranges) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Ayush-840/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
